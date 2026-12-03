@@ -1,0 +1,314 @@
+
+/* =================================
+   ESTILOS DE LA PÁGINA NOSOTROS
+================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #ffffff;
+    color: #26344a;
+}
+
+/* PORTADA */
+
+.nosotros-hero {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 8%;
+    background: linear-gradient(135deg, #2A4AFA, #429FFC, #0CD5FA);
+    color: white;
+}
+
+.nosotros-portada {
+    max-width: 800px;
+}
+
+.etiqueta-nosotros {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.nosotros-hero h1 {
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.nosotros-hero h1 span {
+    color: #77EAFC;
+}
+
+.nosotros-hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn-nosotros {
+    display: inline-block;
+    background: white;
+    color: #275BF5;
+    padding: 15px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-nosotros:hover {
+    background: #77EAFC;
+    color: #1735a8;
+    transform: translateY(-4px);
+}
+
+/* HISTORIA */
+
+.historia {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+    padding: 90px 10%;
+}
+
+.historia-imagen img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(42, 74, 250, 0.15);
+}
+
+.subtitulo {
+    color: #2773F5;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.historia-texto h2 {
+    color: #2A4AFA;
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.historia-texto p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #586477;
+    text-align: justify;
+}
+
+/* MISIÓN Y VISIÓN */
+
+.mision-vision {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 70px 10%;
+    background: #f1f7ff;
+}
+
+.info-card {
+    background: white;
+    padding: 40px 35px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(42, 74, 250, 0.08);
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(42, 74, 250, 0.15);
+}
+
+.info-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.info-card h2 {
+    color: #2A4AFA;
+    font-size: 27px;
+}
+
+.info-card p {
+    color: #586477;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* VALORES */
+
+.valores {
+    padding: 85px 8%;
+}
+
+.titulo-valores {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.titulo-valores span {
+    color: #2773F5;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.titulo-valores h2 {
+    color: #2A4AFA;
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.titulo-valores p {
+    color: #586477;
+    font-size: 16px;
+}
+
+.valores-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.valor-card {
+    background: white;
+    padding: 30px 25px;
+    border: 1px solid #e1edff;
+    border-radius: 18px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.valor-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(42, 74, 250, 0.12);
+}
+
+.valor-icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.valor-card h3 {
+    color: #275BF5;
+    font-size: 19px;
+}
+
+.valor-card p {
+    color: #64748b;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* MENSAJE FINAL */
+
+.mensaje-final {
+    padding: 75px 10%;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #2A4AFA, #0CD5FA);
+}
+
+.mensaje-final h2 {
+    font-size: 32px;
+}
+
+.mensaje-final p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    background: #172d69;
+    color: white;
+}
+
+footer .logo {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+footer .logo span {
+    color: #77EAFC;
+}
+
+footer p {
+    color: #d5e5ff;
+}
+
+footer small {
+    color: #b8c9e8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .historia {
+        grid-template-columns: 1fr;
+        padding: 60px 7%;
+    }
+
+    .mision-vision {
+        grid-template-columns: 1fr;
+        padding: 55px 7%;
+    }
+
+    .valores-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .nosotros-hero {
+        min-height: 350px;
+        padding: 45px 7%;
+    }
+
+    .nosotros-hero h1 {
+        font-size: 34px;
+    }
+
+    .nosotros-hero p {
+        font-size: 15px;
+    }
+
+    .historia-texto h2,
+    .titulo-valores h2 {
+        font-size: 28px;
+    }
+
+    .historia-imagen img {
+        height: 280px;
+    }
+
+    .valores-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mensaje-final h2 {
+        font-size: 25px;
+    }
+
+}
